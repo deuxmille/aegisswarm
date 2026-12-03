@@ -1,0 +1,19 @@
+{
+  "name": "@aegisswarm/bloxchain-guard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "tsx src/deploy.ts",
+    "verify": "tsx src/verify.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@aegisswarm/shared": "*",
+    "@bloxchain/contracts": "^2.0.0",
+    "@bloxchain/sdk": "^2.0.2",
+    "dotenv": "^16.4.7",
+    "viem": "^2.50.0",
+    "zod": "^3.24.1"
+  }
+}

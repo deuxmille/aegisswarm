@@ -1,0 +1,17 @@
+{
+  "name": "@aegisswarm/ens-fleet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "tsx src/deploy.ts",
+    "verify": "tsx src/verify.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@aegisswarm/shared": "*",
+    "dotenv": "^16.4.7",
+    "viem": "^2.50.0",
+    "zod": "^3.24.1"
+  }
+}
