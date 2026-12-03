@@ -1,0 +1,24 @@
+{
+  "name": "aegisswarm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AegisSwarm — Governed Self-Evolving Multi-Agent Quant Economy (ETHGlobal Agentic Markets)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "hedera:bootstrap": "tsx packages/hedera-agents/src/bootstrap.ts",
+    "hedera:verify": "tsx packages/hedera-agents/src/verify.ts",
+    "bloxchain:deploy": "tsx packages/bloxchain-guard/src/deploy.ts",
+    "bloxchain:verify": "tsx packages/bloxchain-guard/src/verify.ts",
+    "ens:deploy": "tsx packages/ens-fleet/src/deploy.ts",
+    "ens:verify": "tsx packages/ens-fleet/src/verify.ts",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

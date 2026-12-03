@@ -1,0 +1,9 @@
+{
+  "network": {
+    "hedera": "testnet",
+    "evm": "sepolia"
+  },
+  "hedera": {},
+  "bloxchain": {},
+  "ens": {}
+}
