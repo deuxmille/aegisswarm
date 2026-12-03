@@ -3,7 +3,61 @@
     "hedera": "testnet",
     "evm": "sepolia"
   },
-  "hedera": {},
+  "hedera": {
+    "operator": {
+      "accountId": "0.0.11708715",
+      "evmAddress": "0x7DbF1A38EEcB5e8e0A888415ddcAD39bfd6d4D5e",
+      "hashscanUrl": "https://hashscan.io/testnet/account/0.0.11708715"
+    },
+    "agents": {
+      "oracle": {
+        "accountId": "0.0.11716403",
+        "evmAddress": "0xd85b043C874D1b2d6846e5287854E8E7Cc793301",
+        "hashscanUrl": "https://hashscan.io/testnet/account/0.0.11716403"
+      },
+      "alpha": {
+        "accountId": "0.0.11716404",
+        "evmAddress": "0x1d2C19C8d53b3513Fb39E54Edd163CD8a268Be4b",
+        "hashscanUrl": "https://hashscan.io/testnet/account/0.0.11716404"
+      },
+      "guardian": {
+        "accountId": "0.0.11716405",
+        "evmAddress": "0x19a16cFb75186EeeFddbcE4a0D3a030386074474",
+        "hashscanUrl": "https://hashscan.io/testnet/account/0.0.11716405"
+      }
+    },
+    "topics": {
+      "ledgerTopicId": "0.0.11716406",
+      "ledgerTopicTx": "0.0.11708715@1796318255.666327290",
+      "ledgerHashscanUrl": "https://hashscan.io/testnet/topic/0.0.11716406",
+      "decisionTopicId": "0.0.11716407",
+      "decisionTopicTx": "0.0.11708715@1796318259.048603888",
+      "decisionHashscanUrl": "https://hashscan.io/testnet/topic/0.0.11716407"
+    },
+    "erc8004": {
+      "registry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+      "oracleAgentId": "207",
+      "oracleTxHash": "0x9b8780a6bb105cf8aea61e2dd38fd8bfbdd35fc5b7e999e91858929587f840c9",
+      "oracleHashscanUrl": "https://hashscan.io/testnet/transaction/0x9b8780a6bb105cf8aea61e2dd38fd8bfbdd35fc5b7e999e91858929587f840c9",
+      "alphaAgentId": "208",
+      "alphaTxHash": "0xa82524e9174ca10e8aa3f92938f35280e8c05706fc3cd8cf409827580709f87b",
+      "alphaHashscanUrl": "https://hashscan.io/testnet/transaction/0xa82524e9174ca10e8aa3f92938f35280e8c05706fc3cd8cf409827580709f87b"
+    },
+    "verification": {
+      "verifiedAt": "2026-12-03T17:24:28.323Z",
+      "x402CostTxId": "0.0.7162784@1796318638.019170822",
+      "x402CostHashscanUrl": "https://hashscan.io/testnet/transaction/0.0.7162784@1796318638.019170822",
+      "ledgerHcsSeq": "4",
+      "ledgerHcsTxId": "0.0.11708715@1796318644.818275649",
+      "saucerSwapTxHash": "0x9e95a2a51447f5d5d0a37d4a12b4744da9bf7914e8cc65f5c7313f9aaa8a1427",
+      "saucerSwapHashscanUrl": "https://hashscan.io/testnet/transaction/0x9e95a2a51447f5d5d0a37d4a12b4744da9bf7914e8cc65f5c7313f9aaa8a1427",
+      "decisionHcsSeq": "1",
+      "decisionHcsTxId": "0.0.11708715@1796318656.770895651",
+      "mirrorLedgerVisible": true,
+      "mirrorDecisionVisible": true
+    }
+  },
   "bloxchain": {},
-  "ens": {}
+  "ens": {},
+  "updatedAt": "2026-12-03T17:24:28.324Z"
 }
