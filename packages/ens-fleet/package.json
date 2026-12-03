@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "exports": {
+    "./erc7930": "./src/erc7930.ts",
+    "./ensip28": "./src/ensip28.ts"
+  },
   "scripts": {
     "deploy": "tsx src/deploy.ts",
     "verify": "tsx src/verify.ts",

@@ -110,6 +110,289 @@
       }
     }
   },
-  "ens": {},
-  "updatedAt": "2026-12-03T17:53:07.239Z"
+  "ens": {
+    "rootName": "aegisswarm-hq.eth",
+    "chainId": 11155111,
+    "ethRegistry": "0xD4eBcbBdF463C9c45784603Db0dDD499BC44A8B4",
+    "ethRegistrar": "0xf633e7FC17e2bbE0D0965D18ec1821dcB754a3d3",
+    "paymentToken": "0x240b0316Df57887DBBE58b586508b19e633a14aa",
+    "erc8004IdentityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+    "erc8004ReputationRegistry": "0x8004B663056A597Dffe9eCcC1965A193B7388713",
+    "resolverAddress": "0x07EeFEe3AAc0ec24E0C1e43749656d6146Fe399e",
+    "resolverDeployTxHash": "0x0b713204446a051739a7692a261cde3ecd074be185cbe6fa36b52930387ee44b",
+    "registration": {
+      "secret": "0x15d7867bcebff62f99393b04436894afb6db8eda314c5c28bc975331388963da",
+      "commitTxHash": "0xaee191b66d9dd50c3e91ff12802a1c15b43d787df0ffd53f0e9776b1df53c6ac",
+      "commitTimestampMs": 1796320659141,
+      "revealTxHash": "0xf425168e8303f125050ffa9bbf9259489b0cbd83592c4d3a1e6945fce19bce87",
+      "revealTxUrl": "https://sepolia.etherscan.io/tx/0xf425168e8303f125050ffa9bbf9259489b0cbd83592c4d3a1e6945fce19bce87",
+      "resolver": "0x07EeFEe3AAc0ec24E0C1e43749656d6146Fe399e",
+      "paymentToken": "0x240b0316Df57887DBBE58b586508b19e633a14aa"
+    },
+    "subregistryAddress": "0x38e732616671D6c4764ed510828fb290BE3091AB",
+    "subregistryUrl": "https://sepolia.etherscan.io/address/0x38e732616671D6c4764ed510828fb290BE3091AB",
+    "subregistryDeployTxHash": "0x34d4c55ec3275025363154e986d10710d6c094eb548f4579543e0fac69819e4c",
+    "subregistrySetTxHash": "0x5272efec4aec8cbaea9cfddfcbb662a10f364f910156c11b18d5bdb48b2bdc12",
+    "sepoliaErc8004": {
+      "oracle": {
+        "agentId": "11519",
+        "txHash": "0x73a2b6dbb81cf30fb1e71243e09e0bda58c2e2e94eb4b493e1b68216a054b800",
+        "uri": "https://aegisswarm.vercel.app/api/a2a?agent=oracle"
+      },
+      "alpha": {
+        "agentId": "11520",
+        "txHash": "0x2eba1facc02efea75209f32f2a7240dd74279402122fa43364ca8c6a7e64cc14",
+        "uri": "https://aegisswarm.vercel.app/api/a2a?agent=alpha"
+      },
+      "guardian": {
+        "agentId": "11521",
+        "txHash": "0x91bc94612a58fa8786b7dd983cb8c29d7b7a20bef72a61043f689f5dc6eda427",
+        "uri": "https://aegisswarm.vercel.app/api/a2a?agent=guardian"
+      },
+      "alpha-gen2": {
+        "agentId": "11522",
+        "txHash": "0xf64c982913b835f3aa2492ee66fda2a4afbc3e59074f221419c959dee38ca794",
+        "uri": "https://aegisswarm.vercel.app/api/a2a?agent=alpha-gen2"
+      }
+    },
+    "subnames": {
+      "labels": [
+        "oracle",
+        "alpha",
+        "guardian",
+        "alpha-gen2"
+      ],
+      "txHashes": {
+        "oracle": "0x66aeddf899de1fb92b971c94ce772e90331ad16390b7a710d91f7207a0675e39",
+        "alpha": "0x77e7110ec81341b3badf1b360186bd886825538e61b12eba1d7455d87bb731d3",
+        "guardian": "0x13b8d4b05f7fafae5190deee61f3971f9a626cacd291a77b5765419e7988750b",
+        "alpha-gen2": "0x9eaf981dd25f2c32e378901344769439c1a20c33d1587654a50edc0dd80b9ab4"
+      }
+    },
+    "erc7930Registries": {
+      "sepolia": "0x0001000003aa36a7148004a818bfb912233c491871b3d84c89a494bd9e",
+      "hederaTestnet": "0x00010000020128148004a818bfb912233c491871b3d84c89a494bd9e"
+    },
+    "resolverUrl": "https://sepolia.etherscan.io/address/0x07EeFEe3AAc0ec24E0C1e43749656d6146Fe399e",
+    "multicallTxHashes": [
+      "0xecf770648effb9bbb9ddaaf797269d36b6797ebd93bccc2d1881b911d73212e2",
+      "0x71f42a92df72f93c5c25283d49f792333bdb6b513a285cf156bebfa59aaf7131",
+      "0x544695dd59a4778ab30e5826578f1f4d2e1bec0b222a09dc1ef25d59ebbf6709",
+      "0x57a08825c5e46f7ab6be3b626ea94c7a4d2769edeb2c650927da234929ff0de3",
+      "0xfe409bf2604e6ef32874acbc2f2b47da0ef168810649e94b32c4f8a4e105c5a8",
+      "0xcf99e2ce5a368c32f82bf7bf09328a3a37e24ac61ab3df3599a624eaed38d3bf"
+    ],
+    "multicallTxUrls": [
+      "https://sepolia.etherscan.io/tx/0xecf770648effb9bbb9ddaaf797269d36b6797ebd93bccc2d1881b911d73212e2",
+      "https://sepolia.etherscan.io/tx/0x71f42a92df72f93c5c25283d49f792333bdb6b513a285cf156bebfa59aaf7131",
+      "https://sepolia.etherscan.io/tx/0x544695dd59a4778ab30e5826578f1f4d2e1bec0b222a09dc1ef25d59ebbf6709",
+      "https://sepolia.etherscan.io/tx/0x57a08825c5e46f7ab6be3b626ea94c7a4d2769edeb2c650927da234929ff0de3",
+      "https://sepolia.etherscan.io/tx/0xfe409bf2604e6ef32874acbc2f2b47da0ef168810649e94b32c4f8a4e105c5a8",
+      "https://sepolia.etherscan.io/tx/0xcf99e2ce5a368c32f82bf7bf09328a3a37e24ac61ab3df3599a624eaed38d3bf"
+    ],
+    "nodes": {
+      "aegisswarm-hq.eth": {
+        "namehash": "0xe072c72ecbd45be2222dfdedebb4aa167828c3b89843cdd17fb13ebb9a7d428e",
+        "primaryAddress": "0x9AB9f294a344d4900D9283110C32dA0D3a060ED0",
+        "role": "SWARM_TREASURY_HQ",
+        "erc8004SepoliaId": null,
+        "erc8004HederaId": null,
+        "ensip28SepoliaAccounts": [
+          "0x7dbf1a38eecb5e8e0a888415ddcad39bfd6d4d5e",
+          "0x2f68cf6ef29f39f40495b107dfabd4014ca0253f",
+          "0x875f394c1ffc3162630fd55a75916526d138d3fb"
+        ],
+        "ensip28HederaAccounts": [
+          "0xd85b043c874d1b2d6846e5287854e8e7cc793301",
+          "0x1d2c19c8d53b3513fb39e54edd163cd8a268be4b",
+          "0x19a16cfb75186eeefddbce4a0d3a030386074474"
+        ],
+        "ensip28ExpiresAt": "1827856927",
+        "textRecordKeys": [
+          "description",
+          "agent-context",
+          "agent-endpoint[mcp]",
+          "agent-endpoint[a2a]",
+          "agent-endpoint[web]",
+          "com.aegisswarm.role",
+          "com.aegisswarm.bloxchain.account",
+          "com.aegisswarm.hedera.account"
+        ]
+      },
+      "oracle.aegisswarm-hq.eth": {
+        "namehash": "0xe787fd044af4c38c3b76cbb444ef7675e16267d419019d8961a02f4c8554725c",
+        "primaryAddress": "0xd85b043C874D1b2d6846e5287854E8E7Cc793301",
+        "role": "ORACLE_ALPHA_PRODUCER",
+        "erc8004SepoliaId": "11519",
+        "erc8004HederaId": "207",
+        "ensip28SepoliaAccounts": [
+          "0x7dbf1a38eecb5e8e0a888415ddcad39bfd6d4d5e"
+        ],
+        "ensip28HederaAccounts": [
+          "0xd85b043c874d1b2d6846e5287854e8e7cc793301"
+        ],
+        "ensip28ExpiresAt": "1827856927",
+        "textRecordKeys": [
+          "description",
+          "agent-context",
+          "agent-endpoint[mcp]",
+          "agent-endpoint[a2a]",
+          "agent-endpoint[web]",
+          "com.aegisswarm.role",
+          "com.aegisswarm.bloxchain.account",
+          "com.aegisswarm.hedera.account",
+          "agent-registration[0x0001000003aa36a7148004a818bfb912233c491871b3d84c89a494bd9e][11519]",
+          "agent-registration[0x00010000020128148004a818bfb912233c491871b3d84c89a494bd9e][207]"
+        ]
+      },
+      "alpha.aegisswarm-hq.eth": {
+        "namehash": "0xa2cb3d9bae897c0948373afc3ade5e83f3f9672e67cf10d821d0ef73ab15d048",
+        "primaryAddress": "0x2f68CF6eF29F39f40495B107Dfabd4014Ca0253f",
+        "role": "ALPHA_TRADER_V1_PRUNED",
+        "erc8004SepoliaId": "11520",
+        "erc8004HederaId": "208",
+        "ensip28SepoliaAccounts": [
+          "0x2f68cf6ef29f39f40495b107dfabd4014ca0253f"
+        ],
+        "ensip28HederaAccounts": [
+          "0x1d2c19c8d53b3513fb39e54edd163cd8a268be4b"
+        ],
+        "ensip28ExpiresAt": "1827856927",
+        "textRecordKeys": [
+          "description",
+          "agent-context",
+          "agent-endpoint[mcp]",
+          "agent-endpoint[a2a]",
+          "agent-endpoint[web]",
+          "com.aegisswarm.role",
+          "com.aegisswarm.bloxchain.account",
+          "com.aegisswarm.hedera.account",
+          "agent-registration[0x0001000003aa36a7148004a818bfb912233c491871b3d84c89a494bd9e][11520]",
+          "agent-registration[0x00010000020128148004a818bfb912233c491871b3d84c89a494bd9e][208]",
+          "com.aegisswarm.eac.status"
+        ]
+      },
+      "guardian.aegisswarm-hq.eth": {
+        "namehash": "0x1ba951eb6fc0703ed777257c1f73bf4f85de9e283493020a59a19c854676bc21",
+        "primaryAddress": "0x875f394c1fFc3162630Fd55a75916526D138d3Fb",
+        "role": "RISK_GUARDIAN_BROADCASTER",
+        "erc8004SepoliaId": "11521",
+        "erc8004HederaId": null,
+        "ensip28SepoliaAccounts": [
+          "0x875f394c1ffc3162630fd55a75916526d138d3fb"
+        ],
+        "ensip28HederaAccounts": [
+          "0x19a16cfb75186eeefddbce4a0d3a030386074474"
+        ],
+        "ensip28ExpiresAt": "1827856927",
+        "textRecordKeys": [
+          "description",
+          "agent-context",
+          "agent-endpoint[mcp]",
+          "agent-endpoint[a2a]",
+          "agent-endpoint[web]",
+          "com.aegisswarm.role",
+          "com.aegisswarm.bloxchain.account",
+          "com.aegisswarm.hedera.account",
+          "agent-registration[0x0001000003aa36a7148004a818bfb912233c491871b3d84c89a494bd9e][11521]"
+        ]
+      },
+      "alpha-gen2.aegisswarm-hq.eth": {
+        "namehash": "0x182cf676b7ef949a1fe548045a11850268a822ae7da8eaeb5228840a05a71edf",
+        "primaryAddress": "0x2f68CF6eF29F39f40495B107Dfabd4014Ca0253f",
+        "role": "ALPHA_TRADER_GEN2_ACTIVE",
+        "erc8004SepoliaId": "11522",
+        "erc8004HederaId": "208",
+        "ensip28SepoliaAccounts": [
+          "0x2f68cf6ef29f39f40495b107dfabd4014ca0253f",
+          "0x7ae26a5066457c9621fc1600a5d65d25930ca912"
+        ],
+        "ensip28HederaAccounts": [
+          "0x1d2c19c8d53b3513fb39e54edd163cd8a268be4b"
+        ],
+        "ensip28ExpiresAt": "1827856927",
+        "textRecordKeys": [
+          "description",
+          "agent-context",
+          "agent-endpoint[mcp]",
+          "agent-endpoint[a2a]",
+          "agent-endpoint[web]",
+          "com.aegisswarm.role",
+          "com.aegisswarm.bloxchain.account",
+          "com.aegisswarm.hedera.account",
+          "agent-registration[0x0001000003aa36a7148004a818bfb912233c491871b3d84c89a494bd9e][11522]",
+          "agent-registration[0x00010000020128148004a818bfb912233c491871b3d84c89a494bd9e][208]",
+          "com.aegisswarm.eac.status"
+        ]
+      }
+    },
+    "eacLifecycle": {
+      "roleBitmap": "16842752",
+      "alphaResource": "49747578351961873600101888628702675272467029400415710410441263855871866175488",
+      "alphaGen2Resource": "33340269875306898346953111356316951689991705278647679357211244696075270881280",
+      "targetAgent": "0x2f68CF6eF29F39f40495B107Dfabd4014Ca0253f",
+      "grantAlphaTxHash": "0x5a51edb0d72e46f8c88c0ac7907bd81d0f69074ced14b8bb03a0950452cac22a",
+      "pruneAlphaTxHash": "0x0b702b7d4cd54c5c1e147d9e90684cf4aba8ec9b73aa35086e8dd133c7ca96a5",
+      "pruneAlphaTxUrl": "https://sepolia.etherscan.io/tx/0x0b702b7d4cd54c5c1e147d9e90684cf4aba8ec9b73aa35086e8dd133c7ca96a5",
+      "regrowGen2TxHash": "0xd80c38dd6a7c73d436417ecca746024f9a44777dc5f76cede3a55f953f91fd7a",
+      "regrowGen2TxUrl": "https://sepolia.etherscan.io/tx/0xd80c38dd6a7c73d436417ecca746024f9a44777dc5f76cede3a55f953f91fd7a"
+    },
+    "verification": {
+      "verifiedAt": "2026-12-03T18:04:38.977Z",
+      "erc7930VectorsPassed": true,
+      "subregistryBound": true,
+      "nodes": {
+        "aegisswarm-hq.eth": {
+          "resolvedAddress": "0x9AB9f294a344d4900D9283110C32dA0D3a060ED0",
+          "role": "SWARM_TREASURY_HQ",
+          "ensip25SepoliaVerified": false,
+          "ensip25HederaVerified": false,
+          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip28VerifiedConsents": 6,
+          "ensip31PaymentRails": 3
+        },
+        "oracle.aegisswarm-hq.eth": {
+          "resolvedAddress": "0xd85b043C874D1b2d6846e5287854E8E7Cc793301",
+          "role": "ORACLE_ALPHA_PRODUCER",
+          "ensip25SepoliaVerified": true,
+          "ensip25HederaVerified": true,
+          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip28VerifiedConsents": 2,
+          "ensip31PaymentRails": 3
+        },
+        "alpha.aegisswarm-hq.eth": {
+          "resolvedAddress": "0x2f68CF6eF29F39f40495B107Dfabd4014Ca0253f",
+          "role": "ALPHA_TRADER_V1_PRUNED",
+          "ensip25SepoliaVerified": true,
+          "ensip25HederaVerified": true,
+          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip28VerifiedConsents": 2,
+          "ensip31PaymentRails": 3
+        },
+        "guardian.aegisswarm-hq.eth": {
+          "resolvedAddress": "0x875f394c1fFc3162630Fd55a75916526D138d3Fb",
+          "role": "RISK_GUARDIAN_BROADCASTER",
+          "ensip25SepoliaVerified": true,
+          "ensip25HederaVerified": false,
+          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip28VerifiedConsents": 2,
+          "ensip31PaymentRails": 3
+        },
+        "alpha-gen2.aegisswarm-hq.eth": {
+          "resolvedAddress": "0x2f68CF6eF29F39f40495B107Dfabd4014Ca0253f",
+          "role": "ALPHA_TRADER_GEN2_ACTIVE",
+          "ensip25SepoliaVerified": true,
+          "ensip25HederaVerified": true,
+          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip28VerifiedConsents": 3,
+          "ensip31PaymentRails": 3
+        }
+      },
+      "eacVerified": {
+        "alphaPrunedHasRoles": false,
+        "alphaGen2ActiveHasRoles": true
+      }
+    }
+  },
+  "updatedAt": "2026-12-03T18:04:38.978Z"
 }
