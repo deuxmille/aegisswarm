@@ -4,6 +4,15 @@
 
 AegisSwarm unifies **ENSv2 Identity & Darwinian Fleet Control** (Sepolia), **Hedera Autonomous Agent Commerce** (`x402` via Blocky402, immutable HCS audit logs, ERC-8004, and SaucerSwap V2 execution on Hedera Testnet), and **Bloxchain Protocol On-Chain Guardrails** (`BasicAccount`, `GuardController`, `RuntimeRBAC` on Sepolia) inside a single real-time Next.js Mission Control Cockpit with native **MCP**, **A2A**, and **HTTP 402** endpoints.
 
+## Empirical Verification & No-Wallet Live Judge Highlights
+
+| Capability | Verified Measurement (Testnet Mainstream Proof) | Live Judge Access (No Wallet Needed) |
+|---|---|---|
+| **Rogue Agent Blocking (`GuardController`)** | Unwhitelisted call (`0x...dEaD`) **100% blocked on-chain** with deterministic `TargetNotWhitelisted` revert ([Proof Tx](https://sepolia.etherscan.io/tx/0xb9bb39691e9f59600c6ed76bea1ba993786668dc991df3e69ee24737d89a3ded)) vs. dual-role Allowed `WETH.deposit()` ([Proof Tx](https://sepolia.etherscan.io/tx/0x2f6a36ea96d398fe5e5942325907373a0b2bfeadd485f46dc913c4c31a3b64a6)) & Review Approve `#12` / Cancel `#13` | Click **Simulate Rogue Agent Attack** in the cockpit (`POST /api/actions/simulate-attack`) |
+| **ENSv2 Native Fleet & ENSIP-25/26/28/31** | **15/15 cross-chain EIP-712 `Consent` proofs** verified across Sepolia (`11155111`) & Hedera (`296`) + **3 ERC-7930** `payment-preference` rails + dual ERC-8004 identities (`#11519`–`#11522` & Hedera `#207`/`#208`) | Live read directly from Sepolia `OwnedResolver` (`GET /api/overview`) |
+| **ENSv2 EAC Pruning & Regrowth** | Live `UserRegistry` role rotation: `alpha.aegisswarm-hq.eth` **pruned (`hasRoles = false`)** -> `alpha-gen2` **active (`hasRoles = true`)** | Click **Verify Live UserRegistry EAC Roles** (`POST /api/actions/ens-eac`) |
+| **Hedera x402 + SaucerSwap V2 + HCS** | Live `0.1 HBAR -> SAUCE` swap (`0.0.1414040`), live Blocky402 `x402` settlements, and immutable HCS P&L Ledger (`0.0.11716406`) + Decision Audit (`0.0.11716407`) | Probe `POST /api/mcp`, `GET /.well-known/agent-card.json`, and `GET /api/x402/alpha-signal` (HTTP `402`) directly in the browser |
+
 ---
 
 ## System Architecture
