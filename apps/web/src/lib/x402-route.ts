@@ -14,12 +14,14 @@ import {
 } from '@hashgraph/sdk';
 import { NextResponse } from 'next/server';
 import { loadRepoEnv, readDeployments } from '@aegisswarm/shared';
+import { getPublicOrigin } from './public-origin';
 
 export const BLOCKY402_FACILITATOR_URL = 'https://api.testnet.blocky402.com';
 export const HEDERA_TESTNET_CAIP = 'hedera:testnet';
 
 function toWebRequestAdapter(req: Request): HTTPAdapter {
   const urlObj = new URL(req.url);
+  const publicOrigin = getPublicOrigin(req);
   const queryParams: Record<string, string | string[]> = {};
   urlObj.searchParams.forEach((v, k) => {
     queryParams[k] = v;
@@ -36,7 +38,7 @@ function toWebRequestAdapter(req: Request): HTTPAdapter {
       return urlObj.pathname;
     },
     getUrl() {
-      return req.url;
+      return `${publicOrigin}${urlObj.pathname}${urlObj.search}`;
     },
     getAcceptHeader() {
       return req.headers.get('accept') || 'application/json';

@@ -145,7 +145,7 @@ export function getEnsSepoliaEnv() {
   });
 
   const publicAppUrl = (
-    process.env.AEGIS_PUBLIC_URL?.trim() || 'https://aegisswarm.vercel.app'
+    process.env.AEGIS_PUBLIC_URL?.trim() || 'https://aegisswarm-29729555494.us-central1.run.app'
   ).replace(/\/$/, '');
 
   return {

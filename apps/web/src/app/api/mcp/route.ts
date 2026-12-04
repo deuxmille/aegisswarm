@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getAegisOverview } from '@/lib/live-state';
+import { getPublicOrigin } from '@/lib/public-origin';
 
 export const dynamic = 'force-dynamic';
 
@@ -53,7 +54,7 @@ const TOOLS = [
 ];
 
 export async function GET(req: Request) {
-  const origin = new URL(req.url).origin;
+  const origin = getPublicOrigin(req);
   return NextResponse.json({
     protocol: 'MCP',
     transport: 'http-json-rpc-2.0',

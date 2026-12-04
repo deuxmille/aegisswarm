@@ -1,6 +1,6 @@
 # AegisSwarm — 3:15 Demo Walkthrough Script (Human-Voiced, >=720p Screen Recording)
 
-> Target length: **3 minutes 15 seconds** (strictly within ETHGlobal's 2–4 minute rule). Record external Chrome (`http://localhost:3000` or live Vercel URL) with clear English narration, clicking real HashScan & Sepolia Etherscan proof links inline.
+> Target length: **3 minutes 15 seconds** (strictly within ETHGlobal's 2–4 minute rule). Record external Chrome (`https://aegisswarm-29729555494.us-central1.run.app` or `http://localhost:3000`) with clear English narration, clicking real HashScan & Sepolia Etherscan proof links inline.
 
 ---
 

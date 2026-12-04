@@ -175,20 +175,20 @@
     },
     "resolverUrl": "https://sepolia.etherscan.io/address/0x07EeFEe3AAc0ec24E0C1e43749656d6146Fe399e",
     "multicallTxHashes": [
-      "0xecf770648effb9bbb9ddaaf797269d36b6797ebd93bccc2d1881b911d73212e2",
-      "0x71f42a92df72f93c5c25283d49f792333bdb6b513a285cf156bebfa59aaf7131",
-      "0x544695dd59a4778ab30e5826578f1f4d2e1bec0b222a09dc1ef25d59ebbf6709",
-      "0x57a08825c5e46f7ab6be3b626ea94c7a4d2769edeb2c650927da234929ff0de3",
-      "0xfe409bf2604e6ef32874acbc2f2b47da0ef168810649e94b32c4f8a4e105c5a8",
-      "0xcf99e2ce5a368c32f82bf7bf09328a3a37e24ac61ab3df3599a624eaed38d3bf"
+      "0x1c3b39122c70080a3bb12cb6b26cbcdddfee2de8c6539cb91417a015b79ac9b4",
+      "0x8162b788569e1d7c64f12401f35827f6818ad31bad2217dc1e74b03a33fbf3ab",
+      "0x6a3f08255eb34f33b38bd7e2b0013fe0cb7b94da1da22fd74bb884c75217b85d",
+      "0xb208e7f3c9247e120540113fc0c589fe420db02ec6e0afbd97882d1aa1abdec1",
+      "0xa91f4fd6c19d9caab8d00ef816eacd6b129bd3895f11fd5a2cfab9923a016e1d",
+      "0xd9739d46d355cae1dccbb6bcd2713cd24c28c294c7ef694d07edab061496ad78"
     ],
     "multicallTxUrls": [
-      "https://sepolia.etherscan.io/tx/0xecf770648effb9bbb9ddaaf797269d36b6797ebd93bccc2d1881b911d73212e2",
-      "https://sepolia.etherscan.io/tx/0x71f42a92df72f93c5c25283d49f792333bdb6b513a285cf156bebfa59aaf7131",
-      "https://sepolia.etherscan.io/tx/0x544695dd59a4778ab30e5826578f1f4d2e1bec0b222a09dc1ef25d59ebbf6709",
-      "https://sepolia.etherscan.io/tx/0x57a08825c5e46f7ab6be3b626ea94c7a4d2769edeb2c650927da234929ff0de3",
-      "https://sepolia.etherscan.io/tx/0xfe409bf2604e6ef32874acbc2f2b47da0ef168810649e94b32c4f8a4e105c5a8",
-      "https://sepolia.etherscan.io/tx/0xcf99e2ce5a368c32f82bf7bf09328a3a37e24ac61ab3df3599a624eaed38d3bf"
+      "https://sepolia.etherscan.io/tx/0x1c3b39122c70080a3bb12cb6b26cbcdddfee2de8c6539cb91417a015b79ac9b4",
+      "https://sepolia.etherscan.io/tx/0x8162b788569e1d7c64f12401f35827f6818ad31bad2217dc1e74b03a33fbf3ab",
+      "https://sepolia.etherscan.io/tx/0x6a3f08255eb34f33b38bd7e2b0013fe0cb7b94da1da22fd74bb884c75217b85d",
+      "https://sepolia.etherscan.io/tx/0xb208e7f3c9247e120540113fc0c589fe420db02ec6e0afbd97882d1aa1abdec1",
+      "https://sepolia.etherscan.io/tx/0xa91f4fd6c19d9caab8d00ef816eacd6b129bd3895f11fd5a2cfab9923a016e1d",
+      "https://sepolia.etherscan.io/tx/0xd9739d46d355cae1dccbb6bcd2713cd24c28c294c7ef694d07edab061496ad78"
     ],
     "nodes": {
       "aegisswarm-hq.eth": {
@@ -207,7 +207,7 @@
           "0x1d2c19c8d53b3513fb39e54edd163cd8a268be4b",
           "0x19a16cfb75186eeefddbce4a0d3a030386074474"
         ],
-        "ensip28ExpiresAt": "1827856927",
+        "ensip28ExpiresAt": "1827889781",
         "textRecordKeys": [
           "description",
           "agent-context",
@@ -231,7 +231,7 @@
         "ensip28HederaAccounts": [
           "0xd85b043c874d1b2d6846e5287854e8e7cc793301"
         ],
-        "ensip28ExpiresAt": "1827856927",
+        "ensip28ExpiresAt": "1827889781",
         "textRecordKeys": [
           "description",
           "agent-context",
@@ -257,7 +257,7 @@
         "ensip28HederaAccounts": [
           "0x1d2c19c8d53b3513fb39e54edd163cd8a268be4b"
         ],
-        "ensip28ExpiresAt": "1827856927",
+        "ensip28ExpiresAt": "1827889781",
         "textRecordKeys": [
           "description",
           "agent-context",
@@ -284,7 +284,7 @@
         "ensip28HederaAccounts": [
           "0x19a16cfb75186eeefddbce4a0d3a030386074474"
         ],
-        "ensip28ExpiresAt": "1827856927",
+        "ensip28ExpiresAt": "1827889781",
         "textRecordKeys": [
           "description",
           "agent-context",
@@ -310,7 +310,7 @@
         "ensip28HederaAccounts": [
           "0x1d2c19c8d53b3513fb39e54edd163cd8a268be4b"
         ],
-        "ensip28ExpiresAt": "1827856927",
+        "ensip28ExpiresAt": "1827889781",
         "textRecordKeys": [
           "description",
           "agent-context",
@@ -338,7 +338,7 @@
       "regrowGen2TxUrl": "https://sepolia.etherscan.io/tx/0xd80c38dd6a7c73d436417ecca746024f9a44777dc5f76cede3a55f953f91fd7a"
     },
     "verification": {
-      "verifiedAt": "2026-12-03T18:04:38.977Z",
+      "verifiedAt": "2026-12-04T03:11:30.497Z",
       "erc7930VectorsPassed": true,
       "subregistryBound": true,
       "nodes": {
@@ -347,7 +347,7 @@
           "role": "SWARM_TREASURY_HQ",
           "ensip25SepoliaVerified": false,
           "ensip25HederaVerified": false,
-          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip26McpUrl": "https://aegisswarm-29729555494.us-central1.run.app/api/mcp",
           "ensip28VerifiedConsents": 6,
           "ensip31PaymentRails": 3
         },
@@ -356,7 +356,7 @@
           "role": "ORACLE_ALPHA_PRODUCER",
           "ensip25SepoliaVerified": true,
           "ensip25HederaVerified": true,
-          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip26McpUrl": "https://aegisswarm-29729555494.us-central1.run.app/api/mcp",
           "ensip28VerifiedConsents": 2,
           "ensip31PaymentRails": 3
         },
@@ -365,7 +365,7 @@
           "role": "ALPHA_TRADER_V1_PRUNED",
           "ensip25SepoliaVerified": true,
           "ensip25HederaVerified": true,
-          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip26McpUrl": "https://aegisswarm-29729555494.us-central1.run.app/api/mcp",
           "ensip28VerifiedConsents": 2,
           "ensip31PaymentRails": 3
         },
@@ -374,7 +374,7 @@
           "role": "RISK_GUARDIAN_BROADCASTER",
           "ensip25SepoliaVerified": true,
           "ensip25HederaVerified": false,
-          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip26McpUrl": "https://aegisswarm-29729555494.us-central1.run.app/api/mcp",
           "ensip28VerifiedConsents": 2,
           "ensip31PaymentRails": 3
         },
@@ -383,7 +383,7 @@
           "role": "ALPHA_TRADER_GEN2_ACTIVE",
           "ensip25SepoliaVerified": true,
           "ensip25HederaVerified": true,
-          "ensip26McpUrl": "https://aegisswarm.vercel.app/api/mcp",
+          "ensip26McpUrl": "https://aegisswarm-29729555494.us-central1.run.app/api/mcp",
           "ensip28VerifiedConsents": 3,
           "ensip31PaymentRails": 3
         }
@@ -394,5 +394,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-03T18:04:38.978Z"
+  "updatedAt": "2026-12-04T03:11:30.497Z"
 }

@@ -1,16 +1,17 @@
 import { NextResponse } from 'next/server';
 import { buildA2AAgentCard } from '@/lib/a2a-card';
 import { getAegisOverview } from '@/lib/live-state';
+import { getPublicOrigin } from '@/lib/public-origin';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: Request) {
-  const origin = new URL(req.url).origin;
+  const origin = getPublicOrigin(req);
   return NextResponse.json(buildA2AAgentCard(origin));
 }
 
 export async function POST(req: Request) {
-  const origin = new URL(req.url).origin;
+  const origin = getPublicOrigin(req);
   let body: any = {};
   try {
     body = await req.json();
