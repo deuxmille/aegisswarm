@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import dotenv from 'dotenv';
+import bundledDeployments from '../../../deployments/testnet.json' with { type: 'json' };
 
 export function findRepoRoot(startDir = process.cwd()): string {
   let dir = path.resolve(startDir);
@@ -89,15 +90,10 @@ export interface DeploymentManifest {
 
 export function readDeployments(repoRoot = findRepoRoot()): DeploymentManifest {
   const p = path.join(repoRoot, 'deployments', 'testnet.json');
-  if (!fs.existsSync(p)) {
-    return {
-      network: { hedera: 'testnet', evm: 'sepolia' },
-      hedera: {},
-      bloxchain: {},
-      ens: {},
-    };
+  if (fs.existsSync(p)) {
+    return JSON.parse(fs.readFileSync(p, 'utf8')) as DeploymentManifest;
   }
-  return JSON.parse(fs.readFileSync(p, 'utf8')) as DeploymentManifest;
+  return bundledDeployments as unknown as DeploymentManifest;
 }
 
 export function updateDeployments(
